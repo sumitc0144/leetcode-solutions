@@ -21,6 +21,7 @@ This repository contains my daily solutions to LeetCode problems.
 | [0026-remove-duplicates-from-sorted-array](https://github.com/sumitc0144/leetcode-solutions/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/sumitc0144/leetcode-solutions/tree/main/0027-remove-element/) | Easy |
 | [0035-search-insert-position](https://github.com/sumitc0144/leetcode-solutions/tree/main/0035-search-insert-position/) | Easy |
+| [0066-plus-one](https://github.com/sumitc0144/leetcode-solutions/tree/main/0066-plus-one/) | Easy |
 | [0217-contains-duplicate](https://github.com/sumitc0144/leetcode-solutions/tree/main/0217-contains-duplicate/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -31,6 +32,7 @@ This repository contains my daily solutions to LeetCode problems.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0007-reverse-integer](https://github.com/sumitc0144/leetcode-solutions/tree/main/0007-reverse-integer/) | Medium |
+| [0066-plus-one](https://github.com/sumitc0144/leetcode-solutions/tree/main/0066-plus-one/) | Easy |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/sumitc0144/leetcode-solutions/tree/main/2520-count-the-digits-that-divide-a-number/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |

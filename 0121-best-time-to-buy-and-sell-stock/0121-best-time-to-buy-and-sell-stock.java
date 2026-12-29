@@ -7,8 +7,7 @@ class Solution {
         for(int i=1;i<prices.length;i++){
             if(prices[i]<min){
                 min=prices[i];
-            }
-            if(prices[i]>min){
+            }else{
                 sold=prices[i];
                 if(sold-min>profit){
                     profit=sold-min;

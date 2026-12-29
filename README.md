@@ -23,6 +23,7 @@ This repository contains my daily solutions to LeetCode problems.
 | [0035-search-insert-position](https://github.com/sumitc0144/leetcode-solutions/tree/main/0035-search-insert-position/) | Easy |
 | [0066-plus-one](https://github.com/sumitc0144/leetcode-solutions/tree/main/0066-plus-one/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sumitc0144/leetcode-solutions/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
+| [0136-single-number](https://github.com/sumitc0144/leetcode-solutions/tree/main/0136-single-number/) | Easy |
 | [0217-contains-duplicate](https://github.com/sumitc0144/leetcode-solutions/tree/main/0217-contains-duplicate/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -52,4 +53,8 @@ This repository contains my daily solutions to LeetCode problems.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sumitc0144/leetcode-solutions/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
+## Bit Manipulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0136-single-number](https://github.com/sumitc0144/leetcode-solutions/tree/main/0136-single-number/) | Easy |
 <!---LeetCode Topics End-->

@@ -24,11 +24,13 @@ This repository contains my daily solutions to LeetCode problems.
 | [0066-plus-one](https://github.com/sumitc0144/leetcode-solutions/tree/main/0066-plus-one/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sumitc0144/leetcode-solutions/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0136-single-number](https://github.com/sumitc0144/leetcode-solutions/tree/main/0136-single-number/) | Easy |
+| [0169-majority-element](https://github.com/sumitc0144/leetcode-solutions/tree/main/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/sumitc0144/leetcode-solutions/tree/main/0217-contains-duplicate/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/sumitc0144/leetcode-solutions/tree/main/0001-two-sum/) | Easy |
+| [0169-majority-element](https://github.com/sumitc0144/leetcode-solutions/tree/main/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/sumitc0144/leetcode-solutions/tree/main/0217-contains-duplicate/) | Easy |
 ## Math
 | Problem Name | Difficulty |
@@ -39,6 +41,7 @@ This repository contains my daily solutions to LeetCode problems.
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0169-majority-element](https://github.com/sumitc0144/leetcode-solutions/tree/main/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/sumitc0144/leetcode-solutions/tree/main/0217-contains-duplicate/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -57,4 +60,16 @@ This repository contains my daily solutions to LeetCode problems.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0136-single-number](https://github.com/sumitc0144/leetcode-solutions/tree/main/0136-single-number/) | Easy |
+## Divide and Conquer
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0169-majority-element](https://github.com/sumitc0144/leetcode-solutions/tree/main/0169-majority-element/) | Easy |
+## Counting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0169-majority-element](https://github.com/sumitc0144/leetcode-solutions/tree/main/0169-majority-element/) | Easy |
+## Boyer–Moore Majority Vote Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0169-majority-element](https://github.com/sumitc0144/leetcode-solutions/tree/main/0169-majority-element/) | Easy |
 <!---LeetCode Topics End-->

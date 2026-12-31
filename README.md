@@ -26,23 +26,27 @@ This repository contains my daily solutions to LeetCode problems.
 | [0136-single-number](https://github.com/sumitc0144/leetcode-solutions/tree/main/0136-single-number/) | Easy |
 | [0169-majority-element](https://github.com/sumitc0144/leetcode-solutions/tree/main/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/sumitc0144/leetcode-solutions/tree/main/0217-contains-duplicate/) | Easy |
+| [0268-missing-number](https://github.com/sumitc0144/leetcode-solutions/tree/main/0268-missing-number/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/sumitc0144/leetcode-solutions/tree/main/0001-two-sum/) | Easy |
 | [0169-majority-element](https://github.com/sumitc0144/leetcode-solutions/tree/main/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/sumitc0144/leetcode-solutions/tree/main/0217-contains-duplicate/) | Easy |
+| [0268-missing-number](https://github.com/sumitc0144/leetcode-solutions/tree/main/0268-missing-number/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0007-reverse-integer](https://github.com/sumitc0144/leetcode-solutions/tree/main/0007-reverse-integer/) | Medium |
 | [0066-plus-one](https://github.com/sumitc0144/leetcode-solutions/tree/main/0066-plus-one/) | Easy |
+| [0268-missing-number](https://github.com/sumitc0144/leetcode-solutions/tree/main/0268-missing-number/) | Easy |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/sumitc0144/leetcode-solutions/tree/main/2520-count-the-digits-that-divide-a-number/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0169-majority-element](https://github.com/sumitc0144/leetcode-solutions/tree/main/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/sumitc0144/leetcode-solutions/tree/main/0217-contains-duplicate/) | Easy |
+| [0268-missing-number](https://github.com/sumitc0144/leetcode-solutions/tree/main/0268-missing-number/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -52,6 +56,7 @@ This repository contains my daily solutions to LeetCode problems.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0035-search-insert-position](https://github.com/sumitc0144/leetcode-solutions/tree/main/0035-search-insert-position/) | Easy |
+| [0268-missing-number](https://github.com/sumitc0144/leetcode-solutions/tree/main/0268-missing-number/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -60,6 +65,7 @@ This repository contains my daily solutions to LeetCode problems.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0136-single-number](https://github.com/sumitc0144/leetcode-solutions/tree/main/0136-single-number/) | Easy |
+| [0268-missing-number](https://github.com/sumitc0144/leetcode-solutions/tree/main/0268-missing-number/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |

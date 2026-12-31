@@ -27,6 +27,7 @@ This repository contains my daily solutions to LeetCode problems.
 | [0169-majority-element](https://github.com/sumitc0144/leetcode-solutions/tree/main/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/sumitc0144/leetcode-solutions/tree/main/0217-contains-duplicate/) | Easy |
 | [0268-missing-number](https://github.com/sumitc0144/leetcode-solutions/tree/main/0268-missing-number/) | Easy |
+| [0283-move-zeroes](https://github.com/sumitc0144/leetcode-solutions/tree/main/0283-move-zeroes/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -52,6 +53,7 @@ This repository contains my daily solutions to LeetCode problems.
 | ------- | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/sumitc0144/leetcode-solutions/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/sumitc0144/leetcode-solutions/tree/main/0027-remove-element/) | Easy |
+| [0283-move-zeroes](https://github.com/sumitc0144/leetcode-solutions/tree/main/0283-move-zeroes/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |

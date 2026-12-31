@@ -13,8 +13,11 @@ class Solution {
                     foundsecond=true;
                 }
         }
+        
         if(!foundsecond)
             return first;
+
+
         boolean foundthird=false;
         for(i=0;i<nums.length-1;i++){
             if(nums[i]<second){

@@ -33,6 +33,7 @@ This repository contains my daily solutions to LeetCode problems.
 | [0485-max-consecutive-ones](https://github.com/sumitc0144/leetcode-solutions/tree/main/0485-max-consecutive-ones/) | Easy |
 | [0704-binary-search](https://github.com/sumitc0144/leetcode-solutions/tree/main/0704-binary-search/) | Easy |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/sumitc0144/leetcode-solutions/tree/main/0744-find-smallest-letter-greater-than-target/) | Easy |
+| [0747-largest-number-at-least-twice-of-others](https://github.com/sumitc0144/leetcode-solutions/tree/main/0747-largest-number-at-least-twice-of-others/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -54,6 +55,7 @@ This repository contains my daily solutions to LeetCode problems.
 | [0217-contains-duplicate](https://github.com/sumitc0144/leetcode-solutions/tree/main/0217-contains-duplicate/) | Easy |
 | [0268-missing-number](https://github.com/sumitc0144/leetcode-solutions/tree/main/0268-missing-number/) | Easy |
 | [0414-third-maximum-number](https://github.com/sumitc0144/leetcode-solutions/tree/main/0414-third-maximum-number/) | Easy |
+| [0747-largest-number-at-least-twice-of-others](https://github.com/sumitc0144/leetcode-solutions/tree/main/0747-largest-number-at-least-twice-of-others/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |

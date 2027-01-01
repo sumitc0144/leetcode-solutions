@@ -31,6 +31,7 @@ This repository contains my daily solutions to LeetCode problems.
 | [0303-range-sum-query-immutable](https://github.com/sumitc0144/leetcode-solutions/tree/main/0303-range-sum-query-immutable/) | Easy |
 | [0414-third-maximum-number](https://github.com/sumitc0144/leetcode-solutions/tree/main/0414-third-maximum-number/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/sumitc0144/leetcode-solutions/tree/main/0485-max-consecutive-ones/) | Easy |
+| [0704-binary-search](https://github.com/sumitc0144/leetcode-solutions/tree/main/0704-binary-search/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -63,6 +64,7 @@ This repository contains my daily solutions to LeetCode problems.
 | ------- | ------- |
 | [0035-search-insert-position](https://github.com/sumitc0144/leetcode-solutions/tree/main/0035-search-insert-position/) | Easy |
 | [0268-missing-number](https://github.com/sumitc0144/leetcode-solutions/tree/main/0268-missing-number/) | Easy |
+| [0704-binary-search](https://github.com/sumitc0144/leetcode-solutions/tree/main/0704-binary-search/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |

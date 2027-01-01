@@ -30,6 +30,7 @@ This repository contains my daily solutions to LeetCode problems.
 | [0283-move-zeroes](https://github.com/sumitc0144/leetcode-solutions/tree/main/0283-move-zeroes/) | Easy |
 | [0303-range-sum-query-immutable](https://github.com/sumitc0144/leetcode-solutions/tree/main/0303-range-sum-query-immutable/) | Easy |
 | [0414-third-maximum-number](https://github.com/sumitc0144/leetcode-solutions/tree/main/0414-third-maximum-number/) | Easy |
+| [0485-max-consecutive-ones](https://github.com/sumitc0144/leetcode-solutions/tree/main/0485-max-consecutive-ones/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |

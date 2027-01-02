@@ -34,6 +34,7 @@ This repository contains my daily solutions to LeetCode problems.
 | [0704-binary-search](https://github.com/sumitc0144/leetcode-solutions/tree/main/0704-binary-search/) | Easy |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/sumitc0144/leetcode-solutions/tree/main/0744-find-smallest-letter-greater-than-target/) | Easy |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/sumitc0144/leetcode-solutions/tree/main/0747-largest-number-at-least-twice-of-others/) | Easy |
+| [0852-peak-index-in-a-mountain-array](https://github.com/sumitc0144/leetcode-solutions/tree/main/0852-peak-index-in-a-mountain-array/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -69,6 +70,7 @@ This repository contains my daily solutions to LeetCode problems.
 | [0268-missing-number](https://github.com/sumitc0144/leetcode-solutions/tree/main/0268-missing-number/) | Easy |
 | [0704-binary-search](https://github.com/sumitc0144/leetcode-solutions/tree/main/0704-binary-search/) | Easy |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/sumitc0144/leetcode-solutions/tree/main/0744-find-smallest-letter-greater-than-target/) | Easy |
+| [0852-peak-index-in-a-mountain-array](https://github.com/sumitc0144/leetcode-solutions/tree/main/0852-peak-index-in-a-mountain-array/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -98,4 +100,8 @@ This repository contains my daily solutions to LeetCode problems.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0303-range-sum-query-immutable](https://github.com/sumitc0144/leetcode-solutions/tree/main/0303-range-sum-query-immutable/) | Easy |
+## Ternary Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0852-peak-index-in-a-mountain-array](https://github.com/sumitc0144/leetcode-solutions/tree/main/0852-peak-index-in-a-mountain-array/) | Medium |
 <!---LeetCode Topics End-->
